@@ -1,0 +1,136 @@
+{
+  "authorization_route": "A_PASS",
+  "authorization_sha256": "c96cb96920308f4aa188890c4c84c61c3a0db7333de0c4579884aca2587ab1a5",
+  "classification": "same reconstructed NASA POWER weather pipeline \u2014 interannual confirmation",
+  "freeze_manifest_sha256": "b6d176ffdbc115f2bc46ccfe37328f7f8a766b3339bcc9dc60d7475a079bd160",
+  "primary_preprocessing": "remove exactly Feb 29 for leap years; no interpolation; measured WS50M; UTC",
+  "schema": "Manuscript_A_holdout_weather_provenance_v2_A4",
+  "years": [
+    {
+      "full_csv_sha256": "5bac029fe48050ff2a3904b05e94bf6c20cce315b69c4942b4506cc66c53831a",
+      "metadata_sha256": "36d7dd14149936747232e3469685590f45d316171f9f502cabfb165afb4d1c3f",
+      "n_primary": 8760,
+      "n_raw": 8760,
+      "primary_csv_sha256": "5bac029fe48050ff2a3904b05e94bf6c20cce315b69c4942b4506cc66c53831a",
+      "raw_json_sha256": "7c2b320386a29408fbe05c06625d33646dbbdb8849acffc6209d96790c4ed54c",
+      "year": 2001
+    },
+    {
+      "full_csv_sha256": "28225de2531e74985fa6c67f561e4b65b0bac07111cc115582c6d7bff61f141f",
+      "metadata_sha256": "7a0db3f4e5d433101f8360b7a742254547f4147313ff09609ec3d8f1b060f0ab",
+      "n_primary": 8760,
+      "n_raw": 8760,
+      "primary_csv_sha256": "28225de2531e74985fa6c67f561e4b65b0bac07111cc115582c6d7bff61f141f",
+      "raw_json_sha256": "18494a93b8133e6a82703bc5f15b87e523581f123b09133b36ec81f2d1bf40a0",
+      "year": 2002
+    },
+    {
+      "full_csv_sha256": "656e9a365c5dd22482724074bd7709526f082f38376f7b9dc5124157b191eb53",
+      "metadata_sha256": "6c684b610ad82c8501b6f95ba7a610d6875776b82fa3dce12f5d8cf5d2672baa",
+      "n_primary": 8760,
+      "n_raw": 8760,
+      "primary_csv_sha256": "656e9a365c5dd22482724074bd7709526f082f38376f7b9dc5124157b191eb53",
+      "raw_json_sha256": "637a01ad1d2ccca269c8f6b3d3d25ab483cdef69f09721bf2a9f9cddc2f63dd2",
+      "year": 2003
+    },
+    {
+      "full_csv_sha256": "3ba146d36b5c07ece63a1f79a13af2fea22eb69157109f1cfe8ac4f03be8b37c",
+      "metadata_sha256": "380869a17664ad3d22c4907660c7781a97e2d21be18207e9792b3145b0c53918",
+      "n_primary": 8760,
+      "n_raw": 8784,
+      "primary_csv_sha256": "acc44deda41d9d4473970dd0ccf833a16e2997a6273014a040ad8f2f9cc645c4",
+      "raw_json_sha256": "4130d8595625f728793fa1d0cd8bdb653b6e9c518c4be06724553593216c291d",
+      "year": 2004
+    },
+    {
+      "full_csv_sha256": "795f9c274c133d976c4d75edb55e578491c09c32a53b627db72069df23ed0e19",
+      "metadata_sha256": "5c45f9c7030d1ef4aa6c68b14eafac90974042ee988d7e3e1f72e529bbe0403b",
+      "n_primary": 8760,
+      "n_raw": 8760,
+      "primary_csv_sha256": "795f9c274c133d976c4d75edb55e578491c09c32a53b627db72069df23ed0e19",
+      "raw_json_sha256": "aaaba07a7e8ac26052bfcea798d557d1aef1181d6dcef190aa5e90df821f885e",
+      "year": 2005
+    },
+    {
+      "full_csv_sha256": "5aa603b378ce8870ab67624dc0a21f3bce0f2c14ce5efa18afa10b115f3c4e33",
+      "metadata_sha256": "938e8ab79fbe918fcde3448a9eff2889d8b253510719368a2058767a1bce3d06",
+      "n_primary": 8760,
+      "n_raw": 8760,
+      "primary_csv_sha256": "5aa603b378ce8870ab67624dc0a21f3bce0f2c14ce5efa18afa10b115f3c4e33",
+      "raw_json_sha256": "27da2ecb2b7549afb1832fbf56598db253d3dde4a39d77f8f0009d48f6ca161d",
+      "year": 2006
+    },
+    {
+      "full_csv_sha256": "c09444398b57935139513dd3d0391f14f80462f8412aa3a23005943d378d0494",
+      "metadata_sha256": "2fea5163cd143463c27461af9b6cb85e95e94fc25ef6dd7ac8b0a6e35f50fe8b",
+      "n_primary": 8760,
+      "n_raw": 8760,
+      "primary_csv_sha256": "c09444398b57935139513dd3d0391f14f80462f8412aa3a23005943d378d0494",
+      "raw_json_sha256": "0ebad5ad871179d51a4186a8063faca1358d6571af689c5238111873d8d51598",
+      "year": 2007
+    },
+    {
+      "full_csv_sha256": "08b398073866c718a5d7e4dbde1cdda4af246476b834b234d24864070fbd3382",
+      "metadata_sha256": "a21c37c8b50e43d40e62d69dc0eb2f60524b3cc945d08db7e7185ffc1ee68a74",
+      "n_primary": 8760,
+      "n_raw": 8760,
+      "primary_csv_sha256": "08b398073866c718a5d7e4dbde1cdda4af246476b834b234d24864070fbd3382",
+      "raw_json_sha256": "b9725b00ef8eae579a1c29acd14b5221aadff5f28436c87f37e208779ed45395",
+      "year": 2009
+    },
+    {
+      "full_csv_sha256": "88d84ca515373ffdf6bd58f72e21c76dcab0a7ce26e469397f1b141f6ea80c55",
+      "metadata_sha256": "cd33d375984f5304c4564dc9803d95b2f253f1c658c986cfbced00536ee138c3",
+      "n_primary": 8760,
+      "n_raw": 8760,
+      "primary_csv_sha256": "88d84ca515373ffdf6bd58f72e21c76dcab0a7ce26e469397f1b141f6ea80c55",
+      "raw_json_sha256": "68d8a6f2674e95ec699513b3fd9b01be10d4df468638de1bc8cd5be764bcde64",
+      "year": 2010
+    },
+    {
+      "full_csv_sha256": "52aadae5ba6cc83d74c22cb686b35d485a906c599ac3dd69ab8d76a578342fa2",
+      "metadata_sha256": "9c7aac3fc6421ce494adece8f14471354f5bd565411abe43573f2c96a27929b0",
+      "n_primary": 8760,
+      "n_raw": 8760,
+      "primary_csv_sha256": "52aadae5ba6cc83d74c22cb686b35d485a906c599ac3dd69ab8d76a578342fa2",
+      "raw_json_sha256": "d8585cc0f6de4ebb43efee6c2d100f799858dedc45f97628f1b3d9429bd576da",
+      "year": 2011
+    },
+    {
+      "full_csv_sha256": "0599473b2648ad05ec4d76ac11664e8681ed5b508daabbdb1c457e8c586391e9",
+      "metadata_sha256": "907ec194a83429ca4646e037ac2a7655c280b2ccdb417ebe9e01bdf9059a9f1f",
+      "n_primary": 8760,
+      "n_raw": 8784,
+      "primary_csv_sha256": "54e13ceab53599475455ad3aa46fa276053d2c04e8527186299dc3599f74a5b9",
+      "raw_json_sha256": "c15d37be0dddc97a09f80559863299883fec95675eadf5b08591925017b7b778",
+      "year": 2012
+    },
+    {
+      "full_csv_sha256": "581d90ba2cfe58d4f88a062a812ea923eea8c26213699f03c379e1dc2818c6a9",
+      "metadata_sha256": "370dfc46fc116adff6c994b4b3a5629c5da3a80de43e2e7a18aea76ccdecb915",
+      "n_primary": 8760,
+      "n_raw": 8760,
+      "primary_csv_sha256": "581d90ba2cfe58d4f88a062a812ea923eea8c26213699f03c379e1dc2818c6a9",
+      "raw_json_sha256": "4301206ec14683ddaf19f19684632b55e10376c11f5e7fe7401be5aabb31327e",
+      "year": 2013
+    },
+    {
+      "full_csv_sha256": "7671c7231680a264e9013ad492d9d1155de157ea0602d0e41f886356a08834b7",
+      "metadata_sha256": "a576d664b5cf9246209af31e54452d9ccee3a8edae4270c863161c56a6d008e6",
+      "n_primary": 8760,
+      "n_raw": 8760,
+      "primary_csv_sha256": "7671c7231680a264e9013ad492d9d1155de157ea0602d0e41f886356a08834b7",
+      "raw_json_sha256": "3340e8c39a2ad135b82432696744c75f1677b497c8eb4a53f1470b5190e526f1",
+      "year": 2014
+    },
+    {
+      "full_csv_sha256": "ab9c7b2f5c5fedc3efe375420a1ebdc53e788542bf334e0fe4eb80955cb49a4a",
+      "metadata_sha256": "4fd0be3449ee90b3624877f68c9a02a616a7e172109a0a75113b6883e353b9a6",
+      "n_primary": 8760,
+      "n_raw": 8760,
+      "primary_csv_sha256": "ab9c7b2f5c5fedc3efe375420a1ebdc53e788542bf334e0fe4eb80955cb49a4a",
+      "raw_json_sha256": "e3eb61b8ad6cc7cae05f1d59f8a53ed4db2ecf1699286fa4a2c7f27b3c26d5b7",
+      "year": 2015
+    }
+  ]
+}

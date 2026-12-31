@@ -1,0 +1,3 @@
+tau,wind_step_mw,n_wind,n_catalogs,n_designs,n_feasible,feasible_fraction,lcoe_star,agsr_star,wind_mw,pv_mw,n_electrolyzer_units,electrolyzer_mw,battery_mw,battery_duration_h,battery_mwh,catalog_index,wind_index
+0.1,0.01,20001,341,6820341,718455,0.10534004091584277,0.308123382215217,0.09998233807396169,108.31,91.69,20,100.0,25.0,1.0,25.0,323,10831
+0.2,0.01,20001,341,6820341,2455411,0.3600129377695338,0.2705613238734851,0.19999137784271018,141.58,58.41999999999999,19,95.0,20.0,1.0,20.0,289,14158

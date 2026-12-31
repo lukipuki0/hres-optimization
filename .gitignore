@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+work/
+experiments/Factorial_Revision_Final/inputs/
+experiments/Factorial_Revision_Final/source_archives/
+source/Manuscript_A_A4_holdout_package/local_stage/

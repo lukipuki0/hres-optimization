@@ -1,0 +1,14 @@
+{
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scipy": "1.16.3",
+  "script_sha256": "3b3cfdb02c7369a637cea04743a5378d7a75cfb0eaeed422ef68d136b56a8d8c",
+  "inputs": {
+    "campaign_bundle.zip": "ee55ec716e493fc2148db40219f8a68da056e04f211bb6c3558c426d271305f0",
+    "archived_results.zip": "6f973dfe3807e3bfb88e014f45926e39624672c7d144f7df8fec19f88043d02f",
+    "main_pending.tex": "36e39fccadd42fc5d43c5632cb1aa31a5dfc2ff6bf4004c7c65db621ff18b45d",
+    "replay_tolerance.py": "3d29892e370c0f95f9beea3deb6453fcd412bc452a88f218f5b643b3dbce8516"
+  }
+}

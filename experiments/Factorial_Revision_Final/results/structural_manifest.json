@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "n_profiles": 480,
+  "n_design_policy_evaluations": 787200,
+  "n_scalar": 540,
+  "inputs": {
+    "Manuscript_A_A4_Campana_bundle.zip": "ee55ec716e493fc2148db40219f8a68da056e04f211bb6c3558c426d271305f0",
+    "Manuscript_A_E5_Experimentacion.zip": "2eae5ff90b1d3848522dcaceed9ce0337866bf5d1ae4f613496c36f7a2110149",
+    "Manuscript_A_A4_Campana_RESULTADOS (1).zip": "6f973dfe3807e3bfb88e014f45926e39624672c7d144f7df8fec19f88043d02f"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "matched_profiles": 14896,
+  "permuted_runs": 42000,
+  "permuted_requests": 25200000,
+  "permuted_checkpoints": 2800,
+  "physical_bound_checks": 734720,
+  "max_bound_minus_actual": -0.0001148180694064,
+  "height_profiles": 168,
+  "new_height_dispatch_evaluations": 734720,
+  "duplicate_prior_design_policy_year": 12300,
+  "max_cross_catalogue_objective_or_export_difference": 0.0,
+  "status": "PASS for stated checks; exploratory and same historical cohort"
+}

@@ -1,0 +1,17 @@
+{
+  "year": 2009,
+  "confirmatory": true,
+  "guard": {
+    "year": 2009,
+    "route": "A_PASS",
+    "manifest_sha256": "b6d176ffdbc115f2bc46ccfe37328f7f8a766b3339bcc9dc60d7475a079bd160",
+    "authorization_sha256": "c96cb96920308f4aa188890c4c84c61c3a0db7333de0c4579884aca2587ab1a5",
+    "weather_provenance_sha256": "5491a29653e9a7d51d6ec7deb6b50af7416baac5b945bcea57e887013a7cd809",
+    "input_sha256": "08b398073866c718a5d7e4dbde1cdda4af246476b834b234d24864070fbd3382",
+    "guard_sha256": "64331b5bb79b9d7e9fa7cb25b8996b5d0634986729a3e8b57cf3b61ff83b2b75"
+  },
+  "NW": 161,
+  "epsilon": 0.01,
+  "budget": 600,
+  "proposal_measure": "actual P0 RANDOM raw-domain proposal + canonical decoder"
+}

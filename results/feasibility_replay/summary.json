@@ -1,0 +1,15 @@
+{
+  "mode": "full",
+  "runs": 2520,
+  "requests": 1512000,
+  "unique_checks": 1348274,
+  "classification_changes": 0,
+  "invalid": 0,
+  "terminal_matches": 2520,
+  "near_target_mismatches": 0,
+  "below_reference_mismatches": 0,
+  "max_lcoe_difference": 5.551115123125783e-17,
+  "max_agsr_difference": 9.71445146547012e-17,
+  "min_abs_agsr_margin": 1.7446011857380483e-09,
+  "gate_pass": true
+}

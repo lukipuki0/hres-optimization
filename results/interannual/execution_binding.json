@@ -1,0 +1,20 @@
+{
+  "auth": "c96cb96920308f4aa188890c4c84c61c3a0db7333de0c4579884aca2587ab1a5",
+  "environment": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "scipy": "1.16.3"
+  },
+  "guard": "64331b5bb79b9d7e9fa7cb25b8996b5d0634986729a3e8b57cf3b61ff83b2b75",
+  "manifest": "b6d176ffdbc115f2bc46ccfe37328f7f8a766b3339bcc9dc60d7475a079bd160",
+  "provenance": "5491a29653e9a7d51d6ec7deb6b50af7416baac5b945bcea57e887013a7cd809",
+  "runner": "f83beac8b2aa0c9b2977f2aaff9b478a5f4040a9935de0042e6133588cac48c7",
+  "scripts": {
+    "exact": "c3def710d6c84cfa95f493163b1d3c496047a34be92018858f2ead90f196fa36",
+    "solvers": "6c0e3f059faf56fd191c7f216941cb7288ba5bcd97e4141fa25a2e9163c1a3f0",
+    "structural": "ea5e38a034e55193ff373494522a9bc2a6b32fbb3816ee85fd5549fb94d87cf9",
+    "target_mass": "a12196949044e4fbe5ad03b752c683c3cc858623fe37f60c4b39c51c088cb38e"
+  }
+}

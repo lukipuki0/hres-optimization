@@ -1,0 +1,5 @@
+file,rows,match,exact_bytes
+year_effects,14,True,True
+effect_summaries,5,True,True
+secondary_success,168,True,True
+symmetric_pairs,7,True,True

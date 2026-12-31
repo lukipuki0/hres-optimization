@@ -1,0 +1,58 @@
+{
+  "table_reproduction": [
+    {
+      "file": "operating_policy/policy_effect_summary.csv",
+      "rows": 480
+    },
+    {
+      "file": "operating_policy/policy_effects.csv",
+      "rows": 6720
+    },
+    {
+      "file": "operating_policy/policy_profiles.csv",
+      "rows": 3584
+    },
+    {
+      "file": "operating_policy/screening_totals.csv",
+      "rows": 4
+    },
+    {
+      "file": "target_sensitivity/curtailment.csv",
+      "rows": 56
+    },
+    {
+      "file": "target_sensitivity/matched_common_probability.csv",
+      "rows": 448
+    },
+    {
+      "file": "target_sensitivity/search_effects.csv",
+      "rows": 2800
+    },
+    {
+      "file": "target_sensitivity/search_sensitivity.csv",
+      "rows": 22400
+    },
+    {
+      "file": "target_sensitivity/target_effects.csv",
+      "rows": 224
+    },
+    {
+      "file": "target_sensitivity/target_sensitivity.csv",
+      "rows": 1792
+    }
+  ],
+  "total_rows_compared": 38508,
+  "archived_factorial_profiles_reproduced": 448,
+  "archived_checkpoint_indicators_reproduced": 168000,
+  "preflight_authorized_years": 14,
+  "single_year_structural_replay": {
+    "year": 2001,
+    "profiles": 5,
+    "matches_archived": true
+  },
+  "python_scripts_parsed": 36,
+  "comparison_rtol": 1e-11,
+  "comparison_atol": 1e-12,
+  "full_campaign_rerun": false,
+  "notes": "Checks performed on the repository candidate. Other long-running experiments and secondary path adaptations were not independently rerun."
+}

@@ -1,0 +1,185 @@
+[
+  {
+    "file": "experiments/formulation_comparison/run_e5.py",
+    "archive": "Manuscript_A_E5_Experimentacion.zip",
+    "member": "run_e5.py",
+    "original_sha256": "d9d1062956e2ff0cac76c267af3570c32f8ebc4b6fae9194cf7c7f9eefcca671",
+    "release_sha256": "4aa2cd9313ce4bec4ac7eb55cb5133e550da281e58865a8f1894dfcae912e70d",
+    "ast_equal": true
+  },
+  {
+    "file": "experiments/formulation_comparison/target_mass.py",
+    "archive": "Manuscript_A_E5_Experimentacion.zip",
+    "member": "target_mass.py",
+    "original_sha256": "7f0b469d6d9d3fb24d71c988364c53912a8d3c446a81fc8bb3b0a00263183568",
+    "release_sha256": "0168fd64dec42fb47cf01bc19ffa94ea36a644679755e2db4364934fb21f2c45",
+    "ast_equal": true
+  },
+  {
+    "file": "experiments/formulation_comparison/make_figures.py",
+    "archive": "Manuscript_A_E5_Experimentacion.zip",
+    "member": "make_figures.py",
+    "original_sha256": "ebc3849f3f57cbdccf4942aca39aaa4c14df0b6193b7fd6b860b30d61f9c2f56",
+    "release_sha256": "6bda2cb8857f75323fb98c751944811911571a659219fd505928d92a6b353c6d",
+    "ast_equal": true
+  },
+  {
+    "file": "experiments/engineering/energy_audit.py",
+    "archive": "Manuscript_A_A4_Energy_supplement.zip",
+    "member": "A4_energy_supplement/energy_audit.py",
+    "original_sha256": "c844d4f52b71b98822b86c77dd77052b85cab8290a7c798111438971ee43d0a8",
+    "release_sha256": "05ddf81b638781dae85716114d7217e2b2eb3c1cb6f0dae7d59babb701a7b952",
+    "ast_equal": true
+  },
+  {
+    "file": "experiments/feasibility_replay/replay_tolerance.py",
+    "archive": "Unificacion_Tolerancia.zip",
+    "member": "replay_tolerance.py",
+    "original_sha256": "3d29892e370c0f95f9beea3deb6453fcd412bc452a88f218f5b643b3dbce8516",
+    "release_sha256": "695765facfa14d595a68fbe791281b38d33232f09aba998098a88c80b1962093",
+    "ast_equal": true
+  },
+  {
+    "file": "experiments/Factorial_Revision_Final/pilot.py",
+    "archive": "Manuscript_A_Factorial_Reproducibilidad.zip",
+    "member": "pilot.py",
+    "original_sha256": "6407ca153d2e7a30fe95a2f0e4d7291175fcfa1ab077cc41b00ef675dc4f18b0",
+    "release_sha256": "2ad71807613ffc26594857e6e353b9a8db24a14d40913e5720cbda7a407d7945",
+    "ast_equal": true
+  },
+  {
+    "file": "experiments/Factorial_Revision_Final/structural.py",
+    "archive": "Manuscript_A_Factorial_Reproducibilidad.zip",
+    "member": "structural.py",
+    "original_sha256": "f9c45a2c08709f5b4ae36339b7e70dbb105fe44db57a6ddf84292ddbf8ac077d",
+    "release_sha256": "5de983cd84332f4cd772a197e0fc6c087f0b6993b5124c06b4e228cfae9639cb",
+    "ast_equal": true
+  },
+  {
+    "file": "experiments/Factorial_Revision_Final/search.py",
+    "archive": "Manuscript_A_Factorial_Reproducibilidad.zip",
+    "member": "search.py",
+    "original_sha256": "7cd890782d4ec8910c999eaa8e9855662123015098799ee58b3078a8e5c08878",
+    "release_sha256": "4ce8d9eee978614c045888dd5adcf5da51fbde47c2ea2b9edadda5ee8cc4afe7",
+    "ast_equal": true
+  },
+  {
+    "file": "experiments/Factorial_Revision_Final/summarize.py",
+    "archive": "Manuscript_A_Factorial_Reproducibilidad.zip",
+    "member": "summarize.py",
+    "original_sha256": "c5d1c1fbb80955dd123ea901c3e8e72228dd0aeff3145515e3ef8c622accc792",
+    "release_sha256": "3f3d10b7d442e49f40afe0b433eb5d9b30f733824cf35fcee2769be9168ec14d",
+    "ast_equal": true
+  },
+  {
+    "file": "experiments/Factorial_Revision_Final/figures.py",
+    "archive": "Manuscript_A_Factorial_Reproducibilidad.zip",
+    "member": "figures.py",
+    "original_sha256": "cead36e13f94e955c6ea5cccab0e85031ebecaa8a90d6c1d7cd73213d43aba89",
+    "release_sha256": "bfe6ab984c9547ff481e9a90bbd5816f1ddf9ee928607f4e775880ba14404b0a",
+    "ast_equal": true
+  },
+  {
+    "file": "experiments/Factorial_Revision_Final/random_audit/audit_random_sampling.py",
+    "archive": "Manuscript_A_Factorial_Reproducibilidad.zip",
+    "member": "random_audit/audit_random_sampling.py",
+    "original_sha256": "0fb3382c66de0782ddd8fbd9b6cfd08e86446f02ef6db2df0838391bf678f1ec",
+    "release_sha256": "b088300a994329077bb87f87e226493b77783b7d5231ed1fb228c6c1c603f938",
+    "ast_equal": true
+  },
+  {
+    "file": "experiments/Revision_Controles/controls.py",
+    "archive": "Manuscript_A_Controles_Reproducibilidad.zip",
+    "member": "Revision_Controles/controls.py",
+    "original_sha256": "9166e3d525c2227f023e8920b1663e5dc2c23e53034c1616c0f64a422f9220b3",
+    "release_sha256": "0f338c0dcb6be1ae908a070bcc40da0919930d5c40b59c6871a8d53d8e40204c",
+    "ast_equal": true
+  },
+  {
+    "file": "experiments/Revision_Controles/physics.py",
+    "archive": "Manuscript_A_Controles_Reproducibilidad.zip",
+    "member": "Revision_Controles/physics.py",
+    "original_sha256": "ed5caecc0eb7e4d3f13b25a6264879284be70a91b25f304393e785979b4407a7",
+    "release_sha256": "d2466e387e8c37fb8ef3f4fe44e8d2c87a42810d6d93f94fd927c317626bcec6",
+    "ast_equal": true
+  },
+  {
+    "file": "experiments/Revision_Controles/summarize.py",
+    "archive": "Manuscript_A_Controles_Reproducibilidad.zip",
+    "member": "Revision_Controles/summarize.py",
+    "original_sha256": "d241ebb83f480eebc3278654500905e142bf486c53cd1b4f7f98960de15156d0",
+    "release_sha256": "784e09b2d4ed0a3c9a791e116c52cae450be2c9520ad0c74829513c0ed590986",
+    "ast_equal": true
+  },
+  {
+    "file": "experiments/target_sensitivity/recalculate.py",
+    "archive": "Manuscript_A_Coherencia_Auditoria.zip",
+    "member": "audit/recalculate.py",
+    "original_sha256": "53665dd65c56a1c743690935f515e4faff6bd23bdf1c6cbe4de71fdf30f9917c",
+    "release_sha256": "cb5a8e6588b9f5598ad61599f506a98d844115e817e9c1eda9eceeeb98a8d74d",
+    "ast_equal": true
+  },
+  {
+    "file": "experiments/operating_policy/recalculate_policy.py",
+    "archive": "Manuscript_A_Revision_Cierre.zip",
+    "member": "audit/recalculate_policy.py",
+    "original_sha256": "94700d47fbed503cd1599f977269fc88a288e82e0e9d3b1824e265f68d696c90",
+    "release_sha256": "febf19b55c0e1c16317971c56a1e69526055bd0d198e7d44dcc88fc1f3a5e0f6",
+    "ast_equal": true
+  },
+  {
+    "file": "experiments/secondary_statistics/outputs/audit_r3.py",
+    "archive": "Manuscript_A_R3_R6_auditoria_adversarial.zip",
+    "member": "outputs/audit_r3.py",
+    "original_sha256": "48e08b508588ece4c84f9e00974b599268ccc7c397cc0b8490e8db1d6ffca2c0",
+    "release_sha256": "1f387bab681eb8899603d0694c5f8ca7e13ffc4f7a3e5438a6e5d0020da17b3e",
+    "ast_equal": true
+  },
+  {
+    "file": "experiments/secondary_statistics/outputs/audit_r5.py",
+    "archive": "Manuscript_A_R3_R6_auditoria_adversarial.zip",
+    "member": "outputs/audit_r5.py",
+    "original_sha256": "8d4df6fc6e1411bfeb305453c748844e00dc02c07a56304d600755a8090f8f34",
+    "release_sha256": "67c5ae4be6e88bd88ffdf80035537f61b892505ae5adb408fddd0f7b7ec24325",
+    "ast_equal": true
+  },
+  {
+    "file": "experiments/numerical_checks/audit_r2.py",
+    "archive": "Manuscript_A_R2_auditoria_adversarial.zip",
+    "member": "audit_r2.py",
+    "original_sha256": "cebc7faaeca448fe7b6b111b29d9432e3d11fce963072eb4b5a12d500a5c6325",
+    "release_sha256": "3f6f13634898765826bd3b3837ef103716dfe4625d17dc06999c220b07cd1da0",
+    "ast_equal": true
+  },
+  {
+    "file": "experiments/numerical_checks/recheck_primary.py",
+    "archive": "Manuscript_A_R2_auditoria_adversarial.zip",
+    "member": "recheck_primary.py",
+    "original_sha256": "904c4c1ab8cdcac835786b66388d25a18150ca5e822de4da0f1ba181044d1400",
+    "release_sha256": "cbcf06afca2ba9fd37ab5bc12851f059a30e1899e36fe7f6515681c89cd75bac",
+    "ast_equal": true
+  },
+  {
+    "file": "experiments/numerical_checks/mass_resolution.py",
+    "archive": "Manuscript_A_R2_auditoria_adversarial.zip",
+    "member": "mass_resolution.py",
+    "original_sha256": "02303648d2fa5bb45de2ce347da64b3642fac4087e60a6665ae6bcda80b68ab5",
+    "release_sha256": "1dabe71e27b08c5f9022a9c396fbe7ca1260f81c0e511fd1e441f8afed89e7a9",
+    "ast_equal": true
+  },
+  {
+    "file": "experiments/numerical_checks/check_development.py",
+    "archive": "Manuscript_A_R2_auditoria_adversarial.zip",
+    "member": "check_development.py",
+    "original_sha256": "bd9e4f9bffd63ae831bf570654c43b330dd88b20f3de78cf46b2bd5d22b4a799",
+    "release_sha256": "877ba6f510f27bf8df6017254dd1c1ee08df4f2aad4f276485122d37731fa3da",
+    "ast_equal": true
+  },
+  {
+    "file": "experiments/Factorial_Revision_Final/figures.py",
+    "change": "Panel title only: Independent battery -> Expanded battery catalogue."
+  },
+  {
+    "change": "Repository-relative paths only in numerical_checks/audit_r2.py, mass_resolution.py, recheck_primary.py and secondary_statistics/outputs/audit_r3.py; original calculations retained. Secondary path adaptations not independently executed in full."
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "authorization_independent_of_optimization_outcome": true,
+  "authorized_years": [
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015
+  ],
+  "classification": "same reconstructed NASA POWER weather pipeline \u2014 interannual confirmation",
+  "manifest_path": "/mnt/data/Manuscript_A_freeze_manifest_v3.json",
+  "manifest_sha256": "b6d176ffdbc115f2bc46ccfe37328f7f8a766b3339bcc9dc60d7475a079bd160",
+  "no_manual_override": true,
+  "route": "A_PASS",
+  "schema": "Manuscript_A_holdout_source_authorization_v2_A4",
+  "source_2008_raw_payload_sha256": "b2f8914708ce27e3b7add7591fc88c00d782ec6cd3da116d28f8d9b866a6d1c1",
+  "source_report_path": "/content/A4_RutaA_58eav_8i/audit/gate_A_report_decimal_corrected.json",
+  "source_report_sha256": "ffeb69533c86566861b1bccd68879fb8a442e76155ce8ea91246f4e26e842c08"
+}

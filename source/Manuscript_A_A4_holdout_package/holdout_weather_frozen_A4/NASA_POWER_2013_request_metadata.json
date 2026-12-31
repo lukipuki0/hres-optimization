@@ -1,0 +1,37 @@
+{
+  "declared_time_standard": "UTC",
+  "header": {
+    "api": {
+      "name": "POWER Hourly API",
+      "version": "v2.10.5"
+    },
+    "end": "20131231",
+    "fill_value": -999.0,
+    "sources": [
+      "MERRA2",
+      "SYN1DEG",
+      "POWER"
+    ],
+    "start": "20130101",
+    "time_standard": "UTC",
+    "title": "NASA/POWER Source Native Resolution Hourly Data"
+  },
+  "messages": [],
+  "parameters_meta": {
+    "ALLSKY_SFC_SW_DWN": {
+      "longname": "All Sky Surface Shortwave Downward Irradiance",
+      "units": "Wh/m^2"
+    },
+    "T2M": {
+      "longname": "Temperature at 2 Meters",
+      "units": "C"
+    },
+    "WS50M": {
+      "longname": "Wind Speed at 50 Meters",
+      "units": "m/s"
+    }
+  },
+  "raw_payload_sha256": "4301206ec14683ddaf19f19684632b55e10376c11f5e7fe7401be5aabb31327e",
+  "request_url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS50M%2CT2M%2CALLSKY_SFC_SW_DWN&community=RE&longitude=110.43&latitude=41.7&start=20130101&end=20131231&format=JSON&time-standard=UTC",
+  "status_code": 200
+}

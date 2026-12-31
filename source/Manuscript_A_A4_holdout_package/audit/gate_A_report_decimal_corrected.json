@@ -1,0 +1,49 @@
+{
+  "schema": "A4_Gate_A_decimal_implementation_erratum_v1",
+  "n_current": 8784,
+  "n_frozen": 8784,
+  "timestamps_exact": true,
+  "frozen_csv_sha256": "f07bb4f566965b5c7c1198958cea44440fd2d35eceeb4bf06020e13a6d635c8c",
+  "current_raw_json_sha256": "b2f8914708ce27e3b7add7591fc88c00d782ec6cd3da116d28f8d9b866a6d1c1",
+  "manifest_sha256": "b6d176ffdbc115f2bc46ccfe37328f7f8a766b3339bcc9dc60d7475a079bd160",
+  "original_gate_report_sha256": "45468acf3e5fe32c1f70b0fecfcafc7d5aae370ed1facd32b9bbeacf209817b0",
+  "original_gate_A_pass": false,
+  "original_report_preserved": true,
+  "comparison": "Decimal from raw JSON and frozen CSV, symmetric ROUND_HALF_EVEN, unchanged 2/2/5 digits; solar Wh/m^2 divided by 1000 exactly",
+  "source_metadata_verified": true,
+  "holdout_retrieval_performed": false,
+  "optimization_outcomes_inspected": false,
+  "variables": {
+    "ws50m": {
+      "decimal_precision": "0.01",
+      "raw_decimal_mismatches": 0,
+      "max_abs_raw_decimal_difference": "0.00",
+      "signed_annual_sum_difference": "0.00",
+      "mismatches_after_symmetric_rounding": 0,
+      "archived_current_csv_mismatches_at_frozen_precision": 0,
+      "min": "0.15",
+      "max": "18.87"
+    },
+    "t2m_c": {
+      "decimal_precision": "0.01",
+      "raw_decimal_mismatches": 0,
+      "max_abs_raw_decimal_difference": "0.00",
+      "signed_annual_sum_difference": "0.00",
+      "mismatches_after_symmetric_rounding": 0,
+      "archived_current_csv_mismatches_at_frozen_precision": 0,
+      "min": "-31.17",
+      "max": "33.11"
+    },
+    "ghi_kwh_m2": {
+      "decimal_precision": "0.00001",
+      "raw_decimal_mismatches": 562,
+      "max_abs_raw_decimal_difference": "2E-16",
+      "signed_annual_sum_difference": "4.5E-15",
+      "mismatches_after_symmetric_rounding": 0,
+      "archived_current_csv_mismatches_at_frozen_precision": 0,
+      "min": "0.0",
+      "max": "1.06235"
+    }
+  },
+  "gate_A_pass": true
+}

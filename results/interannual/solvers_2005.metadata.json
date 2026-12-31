@@ -1,0 +1,57 @@
+{
+  "year": 2005,
+  "confirmatory": true,
+  "algorithms": [
+    "gwo",
+    "ga",
+    "random"
+  ],
+  "taus": [
+    0.1,
+    0.2
+  ],
+  "replicate_ids": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71
+  ],
+  "budget": 600,
+  "guard": {
+    "year": 2005,
+    "route": "A_PASS",
+    "manifest_sha256": "b6d176ffdbc115f2bc46ccfe37328f7f8a766b3339bcc9dc60d7475a079bd160",
+    "authorization_sha256": "c96cb96920308f4aa188890c4c84c61c3a0db7333de0c4579884aca2587ab1a5",
+    "weather_provenance_sha256": "5491a29653e9a7d51d6ec7deb6b50af7416baac5b945bcea57e887013a7cd809",
+    "input_sha256": "795f9c274c133d976c4d75edb55e578491c09c32a53b627db72069df23ed0e19",
+    "guard_sha256": "64331b5bb79b9d7e9fa7cb25b8996b5d0634986729a3e8b57cf3b61ff83b2b75"
+  },
+  "all_budget_exact": true,
+  "all_best_feasible": true
+}

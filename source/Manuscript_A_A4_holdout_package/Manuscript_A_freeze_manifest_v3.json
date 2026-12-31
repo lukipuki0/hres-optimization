@@ -1,0 +1,143 @@
+{
+  "budget_requests": 600,
+  "cross_year_primary_evidence": "year-level effects + median/IQR + directional replication; iid tests sensitivity only",
+  "date": "2026-12-15",
+  "development_year": 2008,
+  "files": {
+    "H2_HRES_trabajo(1).ipynb": {
+      "sha256": "77319bdcc36d6d5f2b62a5c2a3974a88b6ddecc5b7b326201cf941c0316c7066",
+      "size_bytes": 3326445
+    },
+    "Manuscript_A_claim_evidence_matrix_v2.csv": {
+      "sha256": "c5f1c3c505aec8e2d9e3e5a2caeb38eb6019e0615e6cd12f1735968caf3b535d",
+      "size_bytes": 6764
+    },
+    "Manuscript_A_external_formulation_triangulation.csv": {
+      "sha256": "dece3911a7fa85bc984dd0bb51a475eb622087c7a15b42463e5f4dc8780f4466",
+      "size_bytes": 2595
+    },
+    "Manuscript_A_gap_audit_v2.md": {
+      "sha256": "aff2ca1ea7a283861a97add1909275e9ff3bab5616511e00097bd493857935f2",
+      "size_bytes": 6411
+    },
+    "Manuscript_A_holdout_amendment_A4_design_hardening.md": {
+      "sha256": "97a8f7d60d50f1f27a093a288b79ecc9b5b47a6a101e05f120fa0679eb1d7c79",
+      "size_bytes": 6946
+    },
+    "Manuscript_A_holdout_statistical_plan_v2.md": {
+      "sha256": "563f75aac2130028a3c20120e3948baf2b842a5faaccff68efeeb145bfdc1390",
+      "size_bytes": 3474
+    },
+    "Manuscript_A_mathematical_backbone_v1.md": {
+      "sha256": "4baa34d443861b83a9060eba8bb18a83fc7f687d8bb2373c74d9c7bc54c696db",
+      "size_bytes": 6668
+    },
+    "Manuscript_A_methodological_ledger_v5_authoritative.csv": {
+      "sha256": "35ced8ade69b3ee3bbae0d5269229769a811dea1761acbb2ad9cebbc2c648b5a",
+      "size_bytes": 14606
+    },
+    "Manuscript_A_preholdout_implementation_validation_v2.md": {
+      "sha256": "81fd203ba98974253e8272da0389dbc0b4672fd2c2bcd274d0ad09fcb96c5d29",
+      "size_bytes": 2919
+    },
+    "Manuscript_A_protocol_v2_2_authoritative.md": {
+      "sha256": "f6f7512eb047146c30d29fe816ed7b2afe9f8dd33d0af93521ab8dd83fe30dc6",
+      "size_bytes": 21211
+    },
+    "holdout_confirmatory_analysis_v2.py": {
+      "sha256": "64bf605f7be42813d3f693b065cf89b474b1f7b75028ab8b3f502fd851492edb",
+      "size_bytes": 8903
+    },
+    "holdout_exact_reference.py": {
+      "sha256": "c3def710d6c84cfa95f493163b1d3c496047a34be92018858f2ead90f196fa36",
+      "size_bytes": 6376
+    },
+    "holdout_fetch_guarded_v2.py": {
+      "sha256": "32bdf10f3f8ef5eb26b5d89792a41bb16c594b5436a2835e27ca54346fb46e02",
+      "size_bytes": 5278
+    },
+    "holdout_solver_campaign.py": {
+      "sha256": "6c0e3f059faf56fd191c7f216941cb7288ba5bcd97e4141fa25a2e9163c1a3f0",
+      "size_bytes": 4967
+    },
+    "holdout_source_authorize_v2.py": {
+      "sha256": "16ed72105ea5d6b7f3ee3907a3da4c42e14fd0daa22a97c85c5fe8b2b7eb11a1",
+      "size_bytes": 4363
+    },
+    "holdout_structural_profile.py": {
+      "sha256": "ea5e38a034e55193ff373494522a9bc2a6b32fbb3816ee85fd5549fb94d87cf9",
+      "size_bytes": 10393
+    },
+    "hourly_2008.csv": {
+      "sha256": "f07bb4f566965b5c7c1198958cea44440fd2d35eceeb4bf06020e13a6d635c8c",
+      "size_bytes": 376513
+    },
+    "nasa_power_holdout_gate_v2.py": {
+      "sha256": "1a45fc2bb60d2231f2ed301ff8bfac50635852c264a4c886d30e84327531ef73",
+      "size_bytes": 7101
+    }
+  },
+  "focused_algorithms": [
+    "gwo",
+    "ga",
+    "random"
+  ],
+  "holdout_years": [
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015
+  ],
+  "primary_tau_contrast": [
+    0.2,
+    0.1
+  ],
+  "replicate_ids": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71
+  ],
+  "schema": "Manuscript_A_freeze_manifest_v3_A4",
+  "source_authorization": "Route A exact/rounding-compatible equivalence OR Route B source/data-integrity compatibility; optimization outcomes forbidden from source authorization",
+  "status": "PRE_HOLDOUT_FROZEN_A4",
+  "superseded_manifest_sha256": "0629a193bf12adcc6316097c86575db6f3f8fc8b3b5928dd04fe6aa514215230",
+  "supersedes_manifest": "Manuscript_A_freeze_manifest_v2.json",
+  "year_selection_rule": "maximal symmetric complete-calendar-year window around 2008 allowed by NASA POWER Hourly API start 2001-01-01"
+}

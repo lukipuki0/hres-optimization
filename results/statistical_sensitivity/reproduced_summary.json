@@ -1,0 +1,25 @@
+{
+  "schema": "Manuscript_A_confirmatory_analysis_v2_A4",
+  "unit_of_generalization": "year",
+  "n_years": 14,
+  "years": [
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015
+  ],
+  "primary_evidence": "year-level effects + median/IQR + direction count; iid tests sensitivity only",
+  "block_bootstrap": "segment-preserving moving-block, lengths 2 and 3, 10000 replicates",
+  "primary_solver_endpoint": "median absolute regret",
+  "no_run_level_pooling": true
+}
